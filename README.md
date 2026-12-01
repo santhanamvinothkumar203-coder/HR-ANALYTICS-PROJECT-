@@ -1,89 +1,75 @@
-# 🛒 Blinkit Sales Analysis Dashboard | Power BI
+# HR Analytics Dashboard
 
 ## 📌 Project Overview
+This project focuses on HR Analytics to understand employee distribution, employee attrition, salary slabs, job satisfaction, gender distribution, and departmental workforce details.
 
-This project focuses on analysing Blinkit sales data using Microsoft Power BI.
-
-The dashboard provides insights into total sales, average ratings, item performance, outlet locations, outlet sizes, and outlet types.
-
-The objective is to understand sales performance and identify business trends through interactive visualizations.
+The dashboard provides an overview of key HR metrics to support data-driven HR decision-making.
 
 ## 🎯 Project Objectives
+- Analyze total and active employee counts.
+- Understand employee attrition and attrition rates.
+- Analyze attrition by department and gender.
+- Examine employee distribution across salary slabs.
+- Understand job satisfaction by job role.
+- Analyze employee experience trends.
+- Compare employee counts across departments.
 
-- Analyse overall sales performance.
-- Understand item-wise sales.
-- Compare sales by fat content.
-- Analyse outlet size and location.
-- Compare different outlet types.
-- Understand outlet establishment trends.
-- Analyse average ratings and item visibility.
-
-## 🛠️ Tools & Technologies
-
-- Microsoft Power BI
-- Data Visualization
-- Interactive Dashboard
+## 🛠️ Tools Used
+- Power BI (not confirmed from screenshot)
+- HR Analytics Dashboard
 
 ## 📊 Dashboard KPIs
 
 | KPI | Value |
 |---|---:|
-| Total Sales | $1.20M |
-| Average Rating | 3.9 |
-| Number of Items | 8.523K |
-| Average Sales | $141 |
+| Total Employees | 1,403 |
+| Active Employees | 1,186 |
+| Attrition Count | 231 |
+| Attrition Rate | 16.30% |
+| Average Age | 36.94 |
+| Average Experience | 11.30 |
 
-## 🔍 Business Questions
+## 📈 Dashboard Features
 
-1. What are the total sales generated?
-2. Which item categories generate the highest sales?
-3. Which fat content category contributes more to sales?
-4. Which outlet size generates the highest sales?
-5. Which outlet location tier performs better?
-6. Which outlet type generates the highest sales?
-7. How have outlet sales changed over establishment years?
-8. What is the average rating across outlets?
-9. Which outlet type has the highest number of items?
-10. How does item visibility vary across outlet types?
+### 1. Department Analysis
+- Employee distribution by department.
+- Department-wise employee count.
+- Department filtering.
 
-## 📈 Key Findings
+### 2. Attrition Analysis
+- Attrition by department.
+- Attrition by gender.
+- Attrition by salary slab.
+- Attrition by experience.
 
-- Total sales reached $1.20 million.
-- Average customer rating is 3.9.
-- Total number of items is approximately 8.523K.
-- Average sales are $141.
-- Medium-sized outlets generated approximately $507.90K in sales.
-- Tier 3 locations generated the highest sales at 472.13K.
-- Supermarket Type 1 generated the highest total sales at $787,550.
-- Supermarket Type 1 recorded 5,577 items.
-- Low Fat products contributed approximately $732.46K in sales.
-- Regular products contributed approximately $409.41K in sales.
+### 3. Employee Analysis
+- Age group distribution.
+- Average employee age.
+- Average work experience.
 
-## 📊 Dashboard Features
+### 4. Job Satisfaction
+- Job satisfaction analysis by job role.
 
-- Sales KPI cards.
-- Item-wise sales analysis.
-- Fat content analysis.
-- Outlet establishment trend.
-- Outlet size analysis.
-- Outlet location comparison.
-- Outlet type performance.
-- Interactive filters for outlet location type, outlet size, and item type.
+## 🔍 Key Observations
 
-## 📝 Conclusion
+- The dashboard reports 1,403 total employees.
+- There are 1,186 active employees.
+- The reported attrition rate is 16.30%.
+- Average employee age is 36.94.
+- Male attrition is 146 (63.2%).
+- Female attrition is 85 (36.8%).
+- Operations has the highest displayed department employee count at 512.
 
-The Blinkit Sales Analysis Dashboard provides an overview of sales performance across different item categories and outlet types.
+## 📌 Conclusion
 
-The analysis highlights the contribution of outlet sizes, location tiers, and product fat content to overall sales.
+The HR Analytics Dashboard provides an overview of workforce distribution, employee attrition, salary slabs, gender distribution, and job satisfaction.
 
-This project demonstrates the use of Power BI for business data analysis, visualization, and decision-making.
+It helps HR teams understand workforce patterns and identify areas that may require further investigation.
 
 ---
 
-**Project Name:** Blinkit Sales Analysis  
-**Domain:** Retail & E-commerce Analytics  
-**Tool:** Microsoft Power BI  
-**Project Type:** Data Analytics & Visualization
+**Project:** HR Analytics Dashboard  
+**Organization:** Vedakarma
 
-### AUTHOR
+## AUTHOR 
 VINOTHKUMAR
